@@ -30,8 +30,8 @@ github.com/storage-lock/go-filesystem-storage v0.0.2 h1:AHQl3Y0pKSHFqijMvXqvUruJ
 github.com/storage-lock/go-filesystem-storage v0.0.2/go.mod h1:p5ei/RfiVqPE2d0amVAqPbbjQdSSoxpifAM9nFCcPx4=
 github.com/storage-lock/go-memory-locks v0.0.1 h1:rqhsw1YCmWQ+wayu5F3bdc3C0Azfhj0nqdgawHfiduk=
 github.com/storage-lock/go-memory-locks v0.0.1/go.mod h1:Bs7RX76yTtK3GLGUcMuG3lKDFDGO2ahKbLSCGDwjO+k=
-github.com/storage-lock/go-memory-storage v0.0.1 h1:g2tkrMv0BKZK52fjrJgktqBGLNx7PXFWQwMAQDq65GA=
-github.com/storage-lock/go-memory-storage v0.0.1/go.mod h1:4sxMU46piuA1jfAKmkM6y2v4n3+SNqhIIYeq3U0IrKo=
+github.com/storage-lock/go-memory-storage v0.1.0 h1:iK0qQTFofjUJnIHiqFSaWZutoOYy+UNwadQXWuUjj8k=
+github.com/storage-lock/go-memory-storage v0.1.0/go.mod h1:4h4m+tnHjgTqhkCLuVYrMYvidiZaYKckrga3AP6lCl4=
 github.com/storage-lock/go-mysql-locks v0.0.1 h1:bpWEGGByRSjdt509ERcfVcMHXxY5xG5Mny6xRAIIL2M=
 github.com/storage-lock/go-mysql-locks v0.0.1/go.mod h1:949s+62ENRASjlUSj2+4/9KDWMQ9TSLC9ZrzIZTOHR0=
 github.com/storage-lock/go-mysql-storage v0.0.3-0.20230912011331-93f8153bb8b7 h1:mfJqN5Wozx+6YNyRudRVTT8ywV1FciV6JkK4oG6mL1s=
@@ -42,8 +42,8 @@ github.com/storage-lock/go-storage v0.1.0 h1:rMdGHd/0TNGkLpQpurW2q2zSaQ/zircwJ/o
 github.com/storage-lock/go-storage v0.1.0/go.mod h1:dadPDy/3aiXNNgGcbqOCZ48Bafo8tHQl3ybhwKZ4I0o=
 github.com/storage-lock/go-storage-events v0.0.8 h1:LEHEquFf7E+KhM/357w+nXY1/+N0EZeCiZMZhkMNQJI=
 github.com/storage-lock/go-storage-events v0.0.8/go.mod h1:vGFyJHNIrBNAb7bRXHBWBYTWL1m22svGLYwkTc1k3L0=
-github.com/storage-lock/go-storage-lock v0.1.0 h1:JcoNqDNqLnfi6GqHdKfjfmEKHALBaRzNPIDKOHFZ16I=
-github.com/storage-lock/go-storage-lock v0.1.0/go.mod h1:J/s8NP4XIeQmAan91IJWP0R0/3SiZzxLrhctwo2cUDc=
+github.com/storage-lock/go-storage-lock v0.3.1 h1:P7xeCLw4nZFKSbe6TGFF7IuQlZM84abiJxRFz1ObFlM=
+github.com/storage-lock/go-storage-lock v0.3.1/go.mod h1:J/s8NP4XIeQmAan91IJWP0R0/3SiZzxLrhctwo2cUDc=
 github.com/storage-lock/go-storage-lock-factory v0.0.2 h1:EQha+kPfvbgLbfEinuLILE22DTcaTXsX1+7feok2Uck=
 github.com/storage-lock/go-storage-lock-factory v0.0.2/go.mod h1:vg2/LQ5OxpfLRJrUypj1m6sNwtKhzAgfRf3jDXZgakA=
 github.com/storage-lock/go-storage-test-helper v0.0.3 h1:y8B24zJkQaI7uYOW2MTBIHTZXbRpkEG6rS1XMWAttjs=

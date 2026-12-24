@@ -34,3 +34,5 @@ _发布日期：2026-10-12_
 
 - build: 升级依赖到 go-storage/go-storage-lock v0.1.0
 - build: 升级依赖到 v0.1.0，移除被跟踪的构建产物
+- feat: 新增 `observe` 示例（等待者明细、延迟直方图、僵尸锁 dry-run/真删清理）
+- build: go-storage-lock 升级到 v0.3.1，go-memory-storage 升级到 v0.1.0

@@ -14,11 +14,21 @@
 | 示例 | 存储 | 运行 |
 |------|------|------|
 | [quick_start](examples/quick_start/main.go) | 内存（演示用） | `go run ./examples/quick_start` |
+| [observe](examples/observe/main.go) | 内存（指标 / 等待者 / 僵尸锁清理） | `go run ./examples/observe` |
 | [redis](examples/redis/main.go) | Redis（需要组织内 backend 模块权限） | 工作区内 `STORAGE_LOCK_REDIS_URI=redis://localhost:6379/0 go run ./examples/redis` |
 | [mysql](examples/mysql/main.go) | MySQL（需要组织内 backend 模块权限） | 工作区内 `STORAGE_LOCK_MYSQL_DSN=root:pass@tcp(host:3306)/db go run ./examples/mysql` |
 | [etcd](examples/etcd/main.go) | etcd（需要组织内 backend 模块权限） | 工作区内 `STORAGE_LOCK_ETCD_ENDPOINTS=127.0.0.1:2379 go run ./examples/etcd` |
 | [leveldb](examples/leveldb/main.go) | LevelDB（需要组织内 backend 模块权限） | 工作区内 `go run ./examples/leveldb` |
 | [filesystem](examples/filesystem/main.go) | 文件系统（flock） | `go run ./examples/filesystem` |
+
+### 可观测示例 `observe`
+
+[examples/observe](examples/observe/main.go) 不需要任何外部服务，一次运行打印出
+锁的完整可观测面：争用场景下的等待者明细（`Fair = true` 时等待者会写进锁记录，
+`Inspect` 才看得到队列）、`LockMetrics` 的获取延迟/等待时长直方图（固定桶，零外部
+依赖，可直接映射到 Prometheus histogram）、以及 `Sweep` 的僵尸锁清理（先 dry-run
+看命中数、再真正删除）。本生态全部能力与后端矩阵见
+[go-storage-lock/CURRENT_CAPABILITIES.md](../go-storage-lock/CURRENT_CAPABILITIES.md)。
 
 ## 跨语言互操作（HTTP 锁服务网关）
 
