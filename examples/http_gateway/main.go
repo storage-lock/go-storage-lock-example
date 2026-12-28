@@ -40,6 +40,8 @@ func main() {
 
 	// 构造锁服务。NewService 内部强制租约模式（DisableWatchDog，无状态 HTTP
 	// 服务不跑本地看门狗），客户端在租约内自己 renew 续租。
+	// 协调原语端点需要用 NewServiceWithOptions 的 Semaphores / RateLimits 声明容量，
+	// 本示例钉的是已发布的 storage-lock-http-api v0.0.5，那一版还没有这两个字段。
 	service, err := admin.NewService(storage, "cross-lang", storage_lock.StorageLockOptions{})
 	if err != nil {
 		panic(err)
