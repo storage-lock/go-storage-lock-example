@@ -8,7 +8,8 @@ require (
 	github.com/storage-lock/go-memory-storage v0.1.0
 	github.com/storage-lock/go-mysql-locks v0.0.1
 	github.com/storage-lock/go-storage v0.1.1
-	github.com/storage-lock/go-storage-lock v0.3.2
+	github.com/storage-lock/go-storage-lock v0.3.5
+	github.com/storage-lock/go-storage-lock-coordination v0.3.0
 )
 
 require (
@@ -21,7 +22,9 @@ require (
 	github.com/google/uuid v1.6.0 // indirect
 	github.com/pmezard/go-difflib v1.0.0 // indirect
 	github.com/storage-lock/go-events v0.0.5 // indirect
+	github.com/storage-lock/go-leveldb-storage v0.1.1 // indirect
 	github.com/storage-lock/go-mysql-storage v0.1.1 // indirect
+	github.com/storage-lock/go-redis-storage v0.2.0 // indirect
 	github.com/storage-lock/go-sql-based-storage v0.1.1 // indirect
 	github.com/storage-lock/go-storage-events v0.0.8 // indirect
 	github.com/storage-lock/go-storage-lock-factory v0.1.0 // indirect

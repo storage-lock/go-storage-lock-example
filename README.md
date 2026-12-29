@@ -15,6 +15,7 @@
 |------|------|------|
 | [quick_start](examples/quick_start/main.go) | 内存（演示用） | `go run ./examples/quick_start` |
 | [observe](examples/observe/main.go) | 内存（指标 / 等待者 / 僵尸锁清理） | `go run ./examples/observe` |
+| [external_verify](examples/external_verify/main.go) | 外部视角发布验证（fencing 单调 + 信号量 AdoptPermit） | `GOWORK=off go run ./examples/external_verify` |
 | [redis](examples/redis/main.go) | Redis（需要组织内 backend 模块权限） | 工作区内 `STORAGE_LOCK_REDIS_URI=redis://localhost:6379/0 go run ./examples/redis` |
 | [mysql](examples/mysql/main.go) | MySQL（需要组织内 backend 模块权限） | 工作区内 `STORAGE_LOCK_MYSQL_DSN=root:pass@tcp(host:3306)/db go run ./examples/mysql` |
 | [etcd](examples/etcd/main.go) | etcd（需要组织内 backend 模块权限） | 工作区内 `STORAGE_LOCK_ETCD_ENDPOINTS=127.0.0.1:2379 go run ./examples/etcd` |
@@ -29,6 +30,20 @@
 依赖，可直接映射到 Prometheus histogram）、以及 `Sweep` 的僵尸锁清理（先 dry-run
 看命中数、再真正删除）。本生态全部能力与后端矩阵见
 [go-storage-lock/CURRENT_CAPABILITIES.md](../go-storage-lock/CURRENT_CAPABILITIES.md)。
+
+### 发布后外部视角验证 `external_verify`
+
+[examples/external_verify](examples/external_verify/main.go) 用**已发布 tag**（GOPROXY 拉取、
+`GOWORK=off`、无 replace）检查两件发版后才该成立的事：
+
+1. **fencing token 单调**：同一 lockId 释放后由另一个 owner 重新加锁，令牌必须严格递增
+   （输出 `FENCING-MONOTONIC t1=.. t2=..`）；
+2. **信号量许可可在无状态进程重建**：`Acquire` 后释放，用 `(slotID, ownerID)` 凭证
+   `AdoptPermit` 必须被拒绝（`ErrPermitLost`）；重新 `Acquire` 再用凭证重建必须成功
+   （输出 `ADOPT-OK`）。
+
+全部通过时最后一行打印 `EXTERNAL-MINIMAL-OK`，任何一项不符合预期都会以非零码退出。
+发版后把本示例当冒烟用：下游消费者看到的就是同一条路径。
 
 ## 跨语言互操作（HTTP 锁服务网关）
 

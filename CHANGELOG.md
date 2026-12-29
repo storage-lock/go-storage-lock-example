@@ -1,5 +1,23 @@
 # Changelog
 
+## Unreleased
+
+暂无。
+
+## v0.2.1
+_发布日期：2026-12-30_
+
+### 新增
+
+- `examples/external_verify`：纯外部视角的发布冒烟——只从 GOPROXY 拉已发布 tag
+  （`GOWORK=off`、无 replace），验证 fencing token 跨所有权变更严格递增，以及
+  信号量 `AdoptPermit` 能从 `(slotID, ownerID)` 凭证重建句柄、已释放凭证被
+  `ErrPermitLost` 拒绝；全部通过时打印 `EXTERNAL-MINIMAL-OK`，否则非零退出。
+
+### 变更
+
+- 依赖 `go-storage-lock` v0.3.2 → v0.3.5，新增直接依赖
+  `go-storage-lock-coordination` v0.3.0（`AdoptPermit` 在该版本才存在）。
 ## v0.0.6
 _发布日期：2026-10-23_
 
