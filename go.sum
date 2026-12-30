@@ -50,12 +50,12 @@ github.com/storage-lock/go-redis-storage v0.2.0 h1:k22HbKl9DXob0BZXeaNkzv5jaizN/
 github.com/storage-lock/go-redis-storage v0.2.0/go.mod h1:iqd8CBTEi4PAs1oAwziw2xGWz7MncPw8/0gJOjkO3gs=
 github.com/storage-lock/go-sql-based-storage v0.1.1 h1:ihulhO6oGdP+qo1WAuQtWMGxUp+USldJAediSaSTZsc=
 github.com/storage-lock/go-sql-based-storage v0.1.1/go.mod h1:lk0ZzTRCxQJjkWetEYXNioa96y3jjpbGcjOkbQpfEP8=
-github.com/storage-lock/go-storage v0.1.1 h1:NRput8kY0CnZ0Q/om1rO1nD6WHs6JsV+zGm8tOo0gHM=
-github.com/storage-lock/go-storage v0.1.1/go.mod h1:dadPDy/3aiXNNgGcbqOCZ48Bafo8tHQl3ybhwKZ4I0o=
+github.com/storage-lock/go-storage v0.2.0 h1:PQKolbuJCJ85Kh3BZo0Bvzi50hT9BS7xJ/s/K/uyRAk=
+github.com/storage-lock/go-storage v0.2.0/go.mod h1:dadPDy/3aiXNNgGcbqOCZ48Bafo8tHQl3ybhwKZ4I0o=
 github.com/storage-lock/go-storage-events v0.0.8 h1:LEHEquFf7E+KhM/357w+nXY1/+N0EZeCiZMZhkMNQJI=
 github.com/storage-lock/go-storage-events v0.0.8/go.mod h1:vGFyJHNIrBNAb7bRXHBWBYTWL1m22svGLYwkTc1k3L0=
-github.com/storage-lock/go-storage-lock v0.3.5 h1:z5hAPIIWpRDu3UzzbmrX0e4+rlf36qaxtZLYM5a9bIA=
-github.com/storage-lock/go-storage-lock v0.3.5/go.mod h1:LdZizDx1Jc2zVEkhEDMNbcZ767W3cWvKxwWpqfbh6vo=
+github.com/storage-lock/go-storage-lock v0.3.8 h1:ad6/ZmvWCEAs0UltpdU2oozglDBJyQE/fWdmGncM/5k=
+github.com/storage-lock/go-storage-lock v0.3.8/go.mod h1:LdZizDx1Jc2zVEkhEDMNbcZ767W3cWvKxwWpqfbh6vo=
 github.com/storage-lock/go-storage-lock-coordination v0.3.0 h1:Wnj3+GJV2xVwRbDHWB07f/hsZc0sOrb1AWLtZfgng8c=
 github.com/storage-lock/go-storage-lock-coordination v0.3.0/go.mod h1:gVj51Cjg64CMXa5O4jl9lQDBykwRhHhgNSKpy3VKvAI=
 github.com/storage-lock/go-storage-lock-factory v0.1.0 h1:AaeKismK+WhF7foDi5pvGQZYn5AO/iDV4MLRTX+gJSk=
